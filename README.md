@@ -22,3 +22,15 @@ Storytelling & Design: Aplicação de princípios de UX/UI para dashboards, esco
 Arquivos .pbix: Você pode baixar os arquivos e abri-los no Power BI Desktop.
 
 PDF/Imagens: Dentro de cada pasta de projeto, incluí um PDF ou prints das telas para uma consulta rápida sem necessidade do software instalado.
+
+##
+
+📂 Projetos
+
+### 💊 Faturamento de Farmácia (2021–2023)
+
+Dashboard comercial com faturamento total, evolução mensal, vendas por categoria e ranking de produtos, com filtros por período e produto.
+
+![Dashboard de faturamento de farmácia](faturamento_farmacia/preview.png)
+
+Arquivos: [`.pbix`](faturamento_farmacia/faturamento_farmacia.pbix) · [PDF](faturamento_farmacia/faturamento_farmacia.pdf) · [base de dados](faturamento_farmacia/historico_vendas_farmacia.xlsx)
